@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "Gallery images publicly viewable" ON storage.objects;
